@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IEQ Passagem Virgílio - Santuário das Bênçãos - Feliz 2025</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --gold: #D4AF37;
+            --purple: #6A0DAD;
+            --blue: #1E3A8A;
+            --white: #FFFFFF;
+            --light-gold: #FFD700;
+            --dark-bg: #0F172A;
+            --light-bg: rgba(255, 255, 255, 0.05);
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, var(--dark-bg) 0%, #1E293B 50%, #334155 100%);
+            color: var(--white);
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        /* Efeito de luz celestial */
+        .heaven-light {
+            position: fixed;
+            top: -50vh;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100vw;
+            height: 100vh;
+            background: radial-gradient(circle at center, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            pointer-events: none;
+            z-index: 1;
+            animation: lightPulse 8s infinite alternate;
+        }
+        
+        @keyframes lightPulse {
+            0% { opacity: 0.3; }
+            100% { opacity: 0.7; }
+        }
+        
+        /* Partículas douradas */
+        .blessing-particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+        
+        .blessing-particle {
+            position: absolute;
+            background: var(--gold);
+            border-radius: 50%;
+            animation: blessingFloat 15s infinite linear;
+            opacity: 0.6;
+        }
+        
+        @keyframes blessingFloat {
+            0% { transform: translateY(100vh) rotate(0deg); }
+            100% { transform: translateY(-100px) rotate(360deg); }
+        }
+        
+        /* Header celestial */
+        .heavenly-header {
+            text-align: center;
+            padding: 4rem 2rem 3rem;
+            position: relative;
+            z-index: 2;
+            background: linear-gradient(180deg, rgba(15, 23, 42, 0.9) 0%, transparent 100%);
+        }
+        
+        .church-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            font-weight: 900;
+            color: var(--gold);
+            text-shadow: 
+                0 0 30px rgba(212, 175, 55, 0.8),
+                0 0 60px rgba(106, 13, 173, 0.6),
+                0 0 90px rgba(30, 58, 138, 0.4);
+            margin-bottom: 0.5rem;
+            letter-spacing: 2px;
+            position: relative;
+            animation: glow 3s infinite alternate;
+        }
+        
+        @keyframes glow {
+            0% { text-shadow: 0 0 30px rgba(212, 175, 55, 0.8), 0 0 60px rgba(106, 13, 173, 0.6); }
+            100% { text-shadow: 0 0 40px rgba(212, 175, 55, 1), 0 0 80px rgba(106, 13, 173, 0.8), 0 0 120px rgba(30, 58, 138, 0.6); }
+        }
+        
+        .church-subtitle {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            color: var(--light-gold);
+            margin-bottom: 1rem;
+        }
+        
+        .bible-verse {
+            font-style: italic;
+            color: #CBD5E1;
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 1rem auto;
+            padding: 1rem;
+            border-left: 3px solid var(--gold);
+            background: rgba(255, 255, 255, 0.03);
+        }
+        
+        /* Container principal */
+        .heavenly-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+            position: relative;
+            z-index: 2;
+        }
+        
+        /* Card de mensagem principal */
+        .blessing-card {
+            background: linear-gradient(145deg, rgba(30, 58, 138, 0.3), rgba(106, 13, 173, 0.2));
+            backdrop-filter: blur(10px);
+            border: 2px solid var(--gold);
+            border-radius: 25px;
+            padding: 4rem;
+            margin: 3rem 0;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 
+                0 20px 40px rgba(0, 0, 0, 0.4),
+                inset 0 0 50px rgba(212, 175, 55, 0.1);
+        }
+        
+        .blessing-card::before {
+            content: '✨';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 2rem;
+            opacity: 0.5;
+        }
+        
+        .blessing-card::after {
+            content: '✝️';
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            font-size: 2rem;
+            opacity: 0.5;
+        }
+        
+        .new-year-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            color: var(--light-gold);
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+        
+        .new-year-title::before,
+        .new-year-title::after {
+            content: '🎉';
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 2rem;
+        }
+        
+        .new-year-title::before { left: -50px; }
+        .new-year-title::after { right: -50px; }
+        
+        .message-content {
+            font-size: 1.4rem;
+            line-height: 1.8;
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #E2E8F0;
+        }
+        
+        .highlight {
+            color: var(--light-gold);
+            font-weight: 700;
+            font-size: 1.5rem;
+        }
+        
+        /* Seção do culto especial */
+        .service-announcement {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.15), rgba(106, 13, 173, 0.1));
+            border: 3px solid var(--light-gold);
+            border-radius: 20px;
+            padding: 3rem;
+            margin: 3rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-announcement::before {
+            content: '🕊️';
+            position: absolute;
+            top: 15px;
+            left: 20px;
+            font-size: 2.5rem;
+            opacity: 0.3;
+        }
+        
+        .service-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            color: var(--light-gold);
+            margin-bottom: 1.5rem;
+        }
+        
+        .service-time {
+            font-size: 4rem;
+            color: var(--white);
+            background: rgba(212, 175, 55, 0.2);
+            padding: 1rem 3rem;
+            border-radius: 15px;
+            display: inline-block;
+            margin: 1.5rem 0;
+            font-weight: 700;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 20px rgba(212, 175, 55, 0.4); }
+            50% { transform: scale(1.05); box-shadow: 0 0 30px rgba(212, 175, 55, 0.6); }
+            100% { transform: scale(1); box-shadow: 0 0 20px rgba(212, 175, 55, 0.4); }
+        }
+        
+        /* Liderança */
+        .leadership-section {
+            margin: 4rem 0;
+        }
+        
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--gold);
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 25%;
+            width: 50%;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+        }
+        
+        .leadership-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .leader-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .leader-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--gold);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .leader-card::before {
+            content: '🙏';
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            opacity: 0.2;
+            font-size: 1.5rem;
+        }
+        
+        .leader-rank {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: rgba(212, 175, 55, 0.2);
+            color: var(--light-gold);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        
+        .leader-icon {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, var(--gold), var(--purple));
+            border-radius: 50%;
+            margin: 0 auto 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: var(--white);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .leader-name {
+            font-size: 1.6rem;
+            color: var(--white);
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+        
+        .leader-role {
+            color: var(--light-gold);
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .leader-verse {
+            font-style: italic;
+            color: #94A3B8;
+            font-size: 0.9rem;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Ministérios */
+        .ministries-section {
+            margin: 4rem 0;
+        }
+        
+        .ministries-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .ministry-card {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            border: 1px solid rgba(106, 13, 173, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .ministry-card:hover {
+            background: rgba(106, 13, 173, 0.1);
+            transform: translateY(-5px);
+        }
+        
+        .ministry-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--gold);
+        }
+        
+        .ministry-name {
+            font-size: 1.3rem;
+            color: var(--white);
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+        
+        /* Membros especiais */
+        .members-tribute {
+            background: linear-gradient(135deg, rgba(30, 58, 138, 0.2), rgba(106, 13, 173, 0.15));
+            border-radius: 25px;
+            padding: 3rem;
+            margin: 4rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .members-tribute::before {
+            content: '❤️';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 2rem;
+            opacity: 0.3;
+        }
+        
+        .members-tribute::after {
+            content: '⛪';
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            font-size: 2rem;
+            opacity: 0.3;
+        }
+        
+        .hearts-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .heart-item {
+            background: rgba(212, 175, 55, 0.1);
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            color: var(--white);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .heart-item:hover {
+            background: rgba(212, 175, 55, 0.2);
+            transform: scale(1.05);
+        }
+        
+        /* Projeto de Vida */
+        .life-project {
+            background: linear-gradient(135deg, rgba(46, 204, 113, 0.15), rgba(52, 152, 219, 0.1));
+            border: 2px solid #2ECC71;
+            border-radius: 20px;
+            padding: 3rem;
+            margin: 3rem 0;
+            text-align: center;
+        }
+        
+        .project-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #2ECC71;
+            margin-bottom: 1.5rem;
+        }
+        
+        .project-date {
+            font-size: 2.5rem;
+            color: var(--white);
+            background: rgba(46, 204, 113, 0.2);
+            padding: 1rem 2rem;
+            border-radius: 15px;
+            display: inline-block;
+            margin: 1.5rem 0;
+            font-weight: 700;
+        }
+        
+        /* Rodapé celestial */
+        .heavenly-footer {
+            text-align: center;
+            padding: 4rem 2rem;
+            margin-top: 4rem;
+            position: relative;
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+            background: linear-gradient(180deg, transparent, rgba(15, 23, 42, 0.8));
+        }
+        
+        .footer-blessing {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            color: var(--light-gold);
+            margin-bottom: 2rem;
+        }
+        
+        .social-blessings {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .social-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(212, 175, 55, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: var(--gold);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .social-icon:hover {
+            background: rgba(212, 175, 55, 0.3);
+            transform: translateY(-5px);
+        }
+        
+        .copyright {
+            color: #94A3B8;
+            font-size: 0.9rem;
+            margin-top: 2rem;
+        }
+        
+        /* Responsividade */
+        @media (max-width: 1200px) {
+            .church-name { font-size: 3.5rem; }
+            .new-year-title { font-size: 3rem; }
+        }
+        
+        @media (max-width: 768px) {
+            .church-name { 
+                font-size: 2.8rem;
+                line-height: 1.2;
+            }
+            
+            .church-subtitle { font-size: 2rem; }
+            .new-year-title { font-size: 2.5rem; }
+            .new-year-title::before,
+            .new-year-title::after { display: none; }
+            
+            .blessing-card,
+            .service-announcement,
+            .members-tribute {
+                padding: 2rem 1.5rem;
+                margin: 2rem 0;
+            }
+            
+            .service-time { font-size: 3rem; }
+            .project-date { font-size: 2rem; }
+            
+            .leadership-grid,
+            .ministries-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .church-name { font-size: 2.2rem; }
+            .church-subtitle { font-size: 1.8rem; }
+            .new-year-title { font-size: 2rem; }
+            .service-time { font-size: 2.5rem; padding: 0.8rem 1.5rem; }
+            .project-date { font-size: 1.8rem; padding: 0.8rem 1.5rem; }
+        }
+        
+        /* Animações de entrada */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .fade-in {
+            opacity: 0;
+            animation: fadeInUp 0.8s ease forwards;
+        }
+        
+        /* Efeito de luz dourada */
+        .golden-light {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 30% 30%, rgba(212, 175, 55, 0.15), transparent 50%),
+                        radial-gradient(circle at 70% 70%, rgba(106, 13, 173, 0.1), transparent 50%);
+            pointer-events: none;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+    <!-- Efeitos visuais -->
+    <div class="heaven-light"></div>
+    <div class="blessing-particles" id="particles"></div>
+    <div class="golden-light"></div>
+    
+    <!-- Cabeçalho Celestial -->
+    <header class="heavenly-header">
+        <h1 class="church-name">IEQ PASSAGEM VIRGÍLIO</h1>
+        <p class="church-subtitle">Santuário das Bênçãos</p>
+        
+        <div class="bible-verse">
+            "Porque eu bem sei os pensamentos que tenho a vosso respeito, diz o SENHOR; pensamentos de paz, e não de mal, para vos dar o fim que esperais."<br>
+            <strong>Jeremias 29:11</strong>
+        </div>
+        
+        <div style="margin-top: 2rem;">
+            <span style="background: rgba(212, 175, 55, 0.2); color: var(--light-gold); padding: 0.8rem 2rem; border-radius: 50px; font-weight: 600; font-size: 1.2rem;">
+                🎊 FELIZ 2025 🎊
+            </span>
+        </div>
+    </header>
+    
+    <!-- Container Principal -->
+    <div class="heavenly-container">
+        <!-- Mensagem de Ano Novo -->
+        <div class="blessing-card fade-in">
+            <h2 class="new-year-title">NOVO TEMPO, NOVAS BÊNÇÃOS!</h2>
+            
+            <div class="message-content">
+                <p>Amada família da <span class="highlight">IEQ Passagem Virgílio - Santuário das Bênçãos</span>,</p>
+                
+                <p>Com corações cheios de gratidão a Deus, desejamos a cada um de vocês um <span class="highlight">2025 repleto das mais ricas bênçãos celestiais</span>!</p>
+                
+                <p>Que este novo ano seja marcado pela presença gloriosa do Espírito Santo em seus lares, pela saúde que vem do Alto, pela prosperidade que transborda, e pela paz que excede todo entendimento!</p>
+                
+                <p>Cada membro desta igreja é especial aos olhos do Pai. Cada família, cada vida, cada coração que compõe este santuário é <span class="highlight">tesouro precioso</span> nas mãos de Deus!</p>
+                
+                <p style="font-size: 1.6rem; color: var(--light-gold); margin-top: 2rem;">
+                    "O Senhor te abençoe e te guarde; o Senhor faça resplandecer o seu rosto sobre ti e tenha misericórdia de ti; o Senhor sobre ti levante o seu rosto e te dê a paz."<br>
+                    <em style="font-size: 1.2rem;">Números 6:24-26</em>
+                </p>
+            </div>
+        </div>
+        
+        <!-- Convite para o Culto da Virada -->
+        <div class="service-announcement fade-in">
+            <h2 class="service-title">🎇 CULTO DA VIRADA ESPECIAL 🎇</h2>
+            <p style="font-size: 1.5rem; margin-bottom: 1rem;">Venha consagrar o início de 2025 na Casa de Deus!</p>
+            
+            <div class="service-time">
+                <i class="fas fa-clock"></i> 22:00 HS
+            </div>
+            
+            <p style="font-size: 1.3rem; margin-top: 1.5rem;">
+                <strong>Local:</strong> IEQ Passagem Virgílio - Santuário das Bênçãos<br>
+                <strong>Data:</strong> 31 de Dezembro de 2024<br>
+                <strong>Traje:</strong> Especial para a ocasião
+            </p>
+            
+            <p style="font-size: 1.4rem; color: var(--light-gold); margin-top: 2rem; font-weight: 600;">
+                Vamos juntos adorar a Deus pela passagem do ano e consagrar 2025 aos pés do Senhor!
+            </p>
+        </div>
+        
+        <!-- Projeto de Vida -->
+        <div class="life-project fade-in">
+            <h2 class="project-title">📅 PROJETO DE VIDA 2025</h2>
+            <p style="font-size: 1.5rem; margin-bottom: 1rem;">Início de um novo tempo espiritual para sua vida!</p>
+            
+            <div class="project-date">
+                <i class="fas fa-calendar-alt"></i> 02 de Janeiro (Sexta-feira)
+            </div>
+            
+            <p style="font-size: 1.3rem; margin-top: 1.5rem;">
+                <strong>Horário:</strong> 19:30 HS<br>
+                <strong>Tema:</strong> "Vida Nova em Cristo"<br>
+                <strong>Inscrições:</strong> Secretaria da Igreja
+            </p>
+            
+            <p style="font-size: 1.4rem; color: #2ECC71; margin-top: 2rem; font-weight: 600;">
+                Não perca este momento de renovação espiritual para 2025!
+            </p>
+        </div>
+        
+        <!-- Liderança Principal -->
+        <div class="leadership-section fade-in">
+            <h2 class="section-title">🙏 LIDERANÇA ESPIRITUAL</h2>
+            
+            <div class="leadership-grid">
+                <!-- Pastor Titular -->
+                <div class="leader-card">
+                    <div class="leader-rank">PASTOR TITULAR</div>
+                    <div class="leader-icon">👨‍🦳</div>
+                    <h3 class="leader-name">Pr. Raimundo Otávio</h3>
+                    <p class="leader-role">Guia Espiritual Principal</p>
+                    <p class="leader-verse">"Apascenta as minhas ovelhas" - João 21:17</p>
+                </div>
+                
+                <!-- Pastora Auxiliar 1 -->
+                <div class="leader-card">
+                    <div class="leader-rank">PASTORA AUXILIAR</div>
+                    <div class="leader-icon">👵</div>
+                    <h3 class="leader-name">Pra. Maria do Socorro França</h3>
+                    <p class="leader-role">Auxiliar Pastoral</p>
+                    <p class="leader-verse">"A mulher virtuosa é a coroa do seu marido" - Provérbios 12:4</p>
+                </div>
+                
+                <!-- Pastora Auxiliar 2 -->
+                <div class="leader-card">
+                    <div class="leader-rank">PASTORA AUXILIAR</div>
+                    <div class="leader-icon">👩‍🦳</div>
+                    <h3 class="leader-name">Pra. Maria Marlete</h3>
+                    <p class="leader-role">Auxiliar Pastoral</p>
+                    <p class="leader-verse">"Servi uns aos outros" - Gálatas 5:13</p>
+                </div>
+            </div>
+            
+            <!-- Segunda linha de liderança -->
+            <div class="leadership-grid" style="margin-top: 2rem;">
+                <!-- Mestres -->
+                <div class="leader-card">
+                    <div class="leader-rank">MESTRE</div>
+                    <div class="leader-icon">📚</div>
+                    <h3 class="leader-name">Mestre Denilson Rodrigues</h3>
+                    <p class="leader-role">Ensino e Doutrina</p>
+                    <p class="leader-verse">"Examinai as Escrituras" - João 5:39</p>
+                </div>
+                
+                <div class="leader-card">
+                    <div class="leader-rank">MESTRE</div>
+                    <div class="leader-icon">🎓</div>
+                    <h3 class="leader-name">Mestre Gabriel Rebelo</h3>
+                    <p class="leader-role">Ensino e Doutrina</p>
+                    <p class="leader-verse">"Ensina a criança no caminho" - Provérbios 22:6</p>
+                </div>
+                
+                <!-- Missionários -->
+                <div class="leader-card">
+                    <div class="leader-rank">MISSIONÁRIOS</div>
+                    <div class="leader-icon">🌍</div>
+                    <h3 class="leader-name">André e Natália</h3>
+                    <p class="leader-role">Evangelismo e Missões</p>
+                    <p class="leader-verse">"Ide por todo o mundo" - Marcos 16:15</p>
+                </div>
+                
+                <div class="leader-card">
+                    <div class="leader-rank">MISSIONÁRIA</div>
+                    <div class="leader-icon">✝️</div>
+                    <h3 class="leader-name">Missionária Sandra Eymard</h3>
+                    <p class="leader-role">Evangelismo e Missões</p>
+                    <p class="leader-verse">"Eis-me aqui, envia-me a mim" - Isaías 6:8</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Ministérios Especiais -->
+        <div class="ministries-section fade-in">
+            <h2 class="section-title">🎵 MINISTÉRIOS DA IGREJA</h2>
+            
+            <div class="ministries-grid">
+                <!-- Coral -->
+                <div class="ministry-card">
+                    <div class="ministry-icon">🎤</div>
+                    <h3 class="ministry-name">Coral Rosas de Saron</h3>
+                    <p>Ministério de Louvor e Adoração</p>
+                </div>
+                
+                <!-- Diaconato -->
+                <div class="ministry-card">
+                    <div class="ministry-icon">🤝</div>
+                    <h3 class="ministry-name">Grupo do Diaconato</h3>
+                    <p>Serviço e Assistência</p>
+                </div>
+                
+                <!-- Escola Bíblica -->
+                <div class="ministry-card">
+                    <div class="ministry-icon">📖</div>
+                    <h3 class="ministry-name">Escola Bíblica Dominical</h3>
+                    <p>Ensino da Palavra</p>
+                </div>
+                
+                <!-- Juventude -->
+                <div class="ministry-card">
+                    <div class="ministry-icon">👥</div>
+                    <h3 class="ministry-name">Ministério de Jovens</h3>
+                    <p>Geração Eleita</p>
+                </div>
+                
+                <!-- Crianças -->
+                <div class="ministry-card">
+                    <div class="ministry-icon">👧</div>
+                    <h3 class="ministry-name">Ministério Infantil</h3>
+                    <p>Herança do Senhor</p>
+                </div>
+                
+                <!-- Senhoras -->
+                <div class="ministry-card">
+                    <div class="ministry-icon">👩</div>
+                    <h3 class="ministry-name">Sociedade de Senhoras</h3>
+                    <p>Unção e Serviço</p>
+                </div>
+                
+                <!-- Homens -->
+                <div class="ministry-card">
+                    <div class="ministry-icon">👨</div>
+                    <h3 class="ministry-name">Sociedade de Homens</h3>
+                    <p>Liderança e Oração</p>
+                </div>
+                
+                <!-- Intercessão -->
+                <div class="ministry-card">
+                    <div class="ministry-icon">🙏</div>
+                    <h3 class="ministry-name">Ministério de Intercessão</h3>
+                    <p>Guerra Espiritual</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Homenagem a Todos os Membros -->
+        <div class="members-tribute fade-in">
+            <h2 class="section-title">❤️ FAMÍLIA IEQ PASSAGEM VIRGÍLIO</h2>
+            
+            <p style="font-size: 1.4rem; margin-bottom: 2rem; max-width: 800px; margin-left: auto; margin-right: auto;">
+                Aos queridos <span class="highlight">líderes de departamentos</span>, aos <span class="highlight">auxiliares</span>, aos <span class="highlight">cooperadores</span>, e a <span class="highlight">TODA A AMADA MEMBRESIA</span>:
+            </p>
+            
+            <div class="message-content">
+                <p>Vocês são a <span class="highlight">alma deste santuário</span>! Cada sorriso, cada oração, cada gesto de amor, cada oferta de fé compõe o lindo mosaico que é nossa igreja!</p>
+                
+                <p>Aos professores da EBD, aos músicos, aos porteiros, aos que preparam a Santa Ceia, aos que cuidam da limpeza, aos que visitam os enfermos, aos que oram nas madrugadas, aos que evangelizam, aos que contribuem, aos que servem com alegria:</p>
+                
+                <p style="font-size: 1.5rem; color: var(--light-gold); margin: 2rem 0;">
+                    <strong>DEUS VÊ SEU SERVIÇO E PREPARA SUA RECOMPENSA!</strong>
+                </p>
+            </div>
+            
+            <div class="hearts-container">
+                <div class="heart-item">Líderes de Departamento</div>
+                <div class="heart-item">Auxiliares</div>
+                <div class="heart-item">Cooperadores</div>
+                <div class="heart-item">Membros Fiéis</div>
+                <div class="heart-item">Novos Convertidos</div>
+                <div class="heart-item">Visitantes</div>
+                <div class="heart-item">Crianças</div>
+                <div class="heart-item">Jovens</div>
+                <div class="heart-item">Adultos</div>
+                <div class="heart-item">Idosos</div>
+                <div class="heart-item">Famílias</div>
+                <div class="heart-item">Obreiros</div>
+            </div>
+            
+            <p style="font-size: 1.3rem; margin-top: 2rem; color: #CBD5E1;">
+                "Assim como cada um de nós tem um corpo com muitos membros e esses membros não exercem todos a mesma função, assim também em Cristo nós, que somos muitos, formamos um corpo, e cada membro está ligado a todos os outros."<br>
+                <strong>Romanos 12:4-5</strong>
+            </p>
+        </div>
+        
+        <!-- Bênção Final -->
+        <div class="blessing-card fade-in" style="margin-top: 4rem;">
+            <h2 class="new-year-title">BÊNÇÃO APOSTÓLICA PARA 2025</h2>
+            
+            <div class="message-content" style="font-size: 1.5rem;">
+                <p>Que em 2025, <span class="highlight">cada família da IEQ Passagem Virgílio</span> experimente:</p>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin: 2rem 0;">
+                    <div style="background: rgba(212, 175, 55, 0.1); padding: 1.5rem; border-radius: 15px;">
+                        <div style="font-size: 2rem; color: var(--gold); margin-bottom: 0.5rem;">🏠</div>
+                        <strong>PAZ NO LAR</strong><br>
+                        Harmonia familiar
+                    </div>
+                    
+                    <div style="background: rgba(106, 13, 173, 0.1); padding: 1.5rem; border-radius: 15px;">
+                        <div style="font-size: 2rem; color: var(--purple); margin-bottom: 0.5rem;">💼</div>
+                        <strong>PROSPERIDADE</strong><br>
+                        Bênçãos financeiras
+                    </div>
+                    
+                    <div style="background: rgba(46, 204, 113, 0.1); padding: 1.5rem; border-radius: 15px;">
+                        <div style="font-size: 2rem; color: #2ECC71; margin-bottom: 0.5rem;">❤️</div>
+                        <strong>SAÚDE PLENA</strong><br>
+                        Cura e vitalidade
+                    </div>
+                    
+                    <div style="background: rgba(52, 152, 219, 0.1); padding: 1.5rem; border-radius: 15px;">
+                        <div style="font-size: 2rem; color: #3498db; margin-bottom: 0.5rem;">✨</div>
+                        <strong>UNÇÃO RENOVADA</strong><br>
+                        Poder do Espírito Santo
+                    </div>
+                </div>
+                
+                <p style="margin-top: 2rem;">
+                    Que 2025 seja o ano do <span class="highlight">grande avivamento</span> em nossas vidas, famílias e igreja!
+                </p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Rodapé Celestial -->
+    <footer class="heavenly-footer fade-in">
+        <p class="footer-blessing">Que Deus abençoe ricamente cada vida!</p>
+        
+        <div style="max-width: 600px; margin: 0 auto; padding: 2rem; background: rgba(255, 255, 255, 0.03); border-radius: 20px;">
+            <p style="font-size: 1.3rem; margin-bottom: 1rem;">
+                <strong>IEQ PASSAGEM VIRGÍLIO</strong><br>
+                <span style="color: var(--light-gold);">Santuário das Bênçãos</span>
+            </p>
+            
+            <p style="color: #CBD5E1; margin-bottom: 1.5rem;">
+                Rua [Endereço], Passagem Virgílio<br>
+                [Cidade] - [Estado]
+            </p>
+            
+            <div class="social-blessings">
+                <a href="#" class="social-icon" title="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-icon" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-icon" title="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="#" class="social-icon" title="YouTube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+        
+        <p class="copyright">
+            © 2024 IEQ Passagem Virgílio - Santuário das Bênçãos. Todos os direitos reservados.<br>
+            "A minha graça te basta, porque o poder se aperfeiçoa na fraqueza." - 2 Coríntios 12:9
+        </p>
+    </footer>
+
+    <script>
+        // Criar partículas de bênçãos
+        function createBlessingParticles() {
+            const container = document.getElementById('particles');
+            const particleCount = 80;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'blessing-particle';
+                
+                // Tamanho e posição aleatórios
+                const size = Math.random() * 10 + 5;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                particle.style.left = `${Math.random() * 100}vw`;
+                particle.style.top = `${Math.random() * 100}vh`;
+                
+                // Cor aleatória dourada/roxa
+                const colors = ['#D4AF37', '#FFD700', '#9C27B0', '#6A0DAD', '#E1BEE7'];
+                particle.style.background = colors[Math.floor(Math.random() * colors.length)];
+                
+                // Animação personalizada
+                const duration = 10 + Math.random() * 20;
+                const delay = Math.random() * 5;
+                particle.style.animationDuration = `${duration}s`;
+                particle.style.animationDelay = `${delay}s`;
+                
+                container.appendChild(particle);
+            }
+        }
+        
+        // Animar elementos com atraso
+        function animateElements() {
+            const elements = document.querySelectorAll('.fade-in');
+            elements.forEach((el, index) => {
+                el.style.animationDelay = `${index * 0.2}s`;
+            });
+        }
+        
+        // Efeito de texto digitando (opcional)
+        function typeWriterEffect() {
+            const title = document.querySelector('.church-name');
+            const text = title.textContent;
+            title.textContent = '';
+            let i = 0;
+            
+            function type() {
+                if (i < text.length) {
+                    title.textContent += text.charAt(i);
+                    i++;
+                    setTimeout(type, 100);
+                }
+            }
+            
+            setTimeout(type, 1000);
+        }
+        
+        // Criar estrelas piscantes
+        function createTwinklingStars() {
+            const container = document.querySelector('.blessing-particles');
+            const starCount = 30;
+            
+            for (let i = 0; i < starCount; i++) {
+                const star = document.createElement('div');
+                star.style.position = 'absolute';
+                star.style.width = `${Math.random() * 3 + 1}px`;
+                star.style.height = star.style.width;
+                star.style.background = 'white';
+                star.style.borderRadius = '50%';
+                star.style.left = `${Math.random() * 100}vw`;
+                star.style.top = `${Math.random() * 100}vh`;
+                star.style.opacity = '0.3';
+                star.style.animation = `twinkle ${2 + Math.random() * 3}s infinite alternate`;
+                
+                // Adicionar animação de piscar
+                const style = document.createElement('style');
+                style.textContent = `
+                    @keyframes twinkle {
+                        0%, 100% { opacity: 0.1; transform: scale(1); }
+                        50% { opacity: 0.8; transform: scale(1.2); }
+                    }
+                `;
+                document.head.appendChild(style);
+                
+                container.appendChild(star);
+            }
+        }
+        
+        // Compartilhar bênção
+        function setupShareButton() {
+            const shareBtn = document.createElement('button');
+            shareBtn.innerHTML = '📢 Compartilhar Esta Bênção';
+            shareBtn.style.position = 'fixed';
+            shareBtn.style.bottom = '20px';
+            shareBtn.style.right = '20px';
+            shareBtn.style.background = 'linear-gradient(45deg, #D4AF37, #FFD700)';
+            shareBtn.style.color = '#0F172A';
+            shareBtn.style.border = 'none';
+            shareBtn.style.padding = '15px 25px';
+            shareBtn.style.borderRadius = '50px';
+            shareBtn.style.fontWeight = 'bold';
+            shareBtn.style.cursor = 'pointer';
+            shareBtn.style.zIndex = '1000';
+            shareBtn.style.boxShadow = '0 5px 15px rgba(212, 175, 55, 0.4)';
+            
+            shareBtn.addEventListener('click', () => {
+                const shareText = `✨ BÊNÇÃO DE ANO NOVO - IEQ PASSAGEM VIRGÍLIO ✨\n\nQue 2025 seja repleto das bênçãos de Deus para você e sua família!\n\n"O Senhor te abençoe e te guarde!" - Números 6:24\n\n#IEQPassagemVirgilio #SantuárioDasBênçãos #Feliz2025`;
+                
+                if (navigator.share) {
+                    navigator.share({
+                        title: 'Bênção de Ano Novo - IEQ Passagem Virgílio',
+                        text: shareText,
+                        url: window.location.href
+                    });
+                } else {
+                    navigator.clipboard.writeText(shareText)
+                        .then(() => alert('Bênção copiada! Compartilhe com seus amigos e familiares! 📖✨'))
+                        .catch(() => alert('Texto copiado para compartilhar!'));
+                }
+            });
+            
+            document.body.appendChild(shareBtn);
+        }
+        
+        // Inicializar tudo quando a página carregar
+        document.addEventListener('DOMContentLoaded', () => {
+            createBlessingParticles();
+            createTwinklingStars();
+            animateElements();
+            typeWriterEffect();
+            setupShareButton();
+            
+            // Efeito inicial
+            setTimeout(() => {
+                document.querySelector('.heavenly-header').style.animation = 'fadeInUp 1.5s ease forwards';
+            }, 500);
+            
+            // Log no console
+            console.log('✨ IEQ Passagem Virgílio - Santuário das Bênçãos ✨');
+            console.log('🙏 Que Deus abençoe ricamente cada visitante!');
+            console.log('🎊 Feliz 2025 - Ano de Avivamento e Bênçãos!');
+        });
+        
+        // Efeito de rolagem suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
